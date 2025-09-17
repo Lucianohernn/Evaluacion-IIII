@@ -1,0 +1,13 @@
+.navbar {
+    background-color: #877000 !important;
+    padding: 5px;
+}
+.mi-navbar .nav-link {
+    color: #ffffff !important;
+    font-size: 18px;
+    font-weight: bold;
+}
+.mi-navbar .nav-link.active {
+    background-color: #534600; /* Fondo más claro */
+    color: #ffffff !important;
+}
